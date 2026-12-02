@@ -109,7 +109,7 @@ streamlit run app.py
 
 ## 9. Структура репозитория
 
-- `AI_HW1.ipynb` — ноутбук со всеми экспериментами.
+- `AI_HW1_Regression_with_inference_pro-3.ipynb` — ноутбук со всеми экспериментами.
 - `model.pickle` — обученный пайплайн.
 - `app.py` — код приложения.
 - `eda.csv` — данные для визуализации.
